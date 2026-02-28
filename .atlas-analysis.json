@@ -1,0 +1,193 @@
+{
+  "projectType": "framework",
+  "projectName": "Better Auth",
+  "projectDescription": "The most comprehensive authentication framework for TypeScript",
+  "theme": "aspen",
+  "primaryColor": "#6366f1",
+  "lightColor": "#818cf8",
+  "darkColor": "#4f46e5",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "introduction",
+              "installation",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/architecture",
+              "concepts/configuration",
+              "concepts/sessions",
+              "concepts/database",
+              "concepts/plugins",
+              "concepts/cli"
+            ]
+          },
+          {
+            "group": "Authentication Methods",
+            "pages": [
+              "authentication/email-password",
+              "authentication/oauth",
+              "authentication/magic-link",
+              "authentication/passkey",
+              "authentication/email-otp",
+              "authentication/phone-number",
+              "authentication/anonymous"
+            ]
+          },
+          {
+            "group": "Social Providers",
+            "pages": [
+              "social-providers/overview",
+              "social-providers/google",
+              "social-providers/github",
+              "social-providers/discord",
+              "social-providers/apple",
+              "social-providers/microsoft",
+              "social-providers/custom"
+            ]
+          },
+          {
+            "group": "Database Adapters",
+            "pages": [
+              "adapters/overview",
+              "adapters/prisma",
+              "adapters/drizzle",
+              "adapters/kysely",
+              "adapters/mongodb",
+              "adapters/memory"
+            ]
+          },
+          {
+            "group": "Framework Integrations",
+            "pages": [
+              "integrations/overview",
+              "integrations/nextjs",
+              "integrations/sveltekit",
+              "integrations/solid-start",
+              "integrations/tanstack-start",
+              "integrations/node"
+            ]
+          },
+          {
+            "group": "Plugins",
+            "pages": [
+              "plugins/overview",
+              "plugins/two-factor",
+              "plugins/organization",
+              "plugins/admin",
+              "plugins/bearer",
+              "plugins/jwt",
+              "plugins/oauth-proxy",
+              "plugins/oidc-provider",
+              "plugins/device-authorization",
+              "plugins/username",
+              "plugins/siwe",
+              "plugins/custom"
+            ]
+          },
+          {
+            "group": "Client",
+            "pages": [
+              "client/overview",
+              "client/react",
+              "client/vue",
+              "client/svelte",
+              "client/solid",
+              "client/vanilla"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/security",
+              "guides/rate-limiting",
+              "guides/error-handling",
+              "guides/testing",
+              "guides/deployment",
+              "guides/migration"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Server API",
+            "pages": [
+              "api/server/better-auth",
+              "api/server/options",
+              "api/server/session",
+              "api/server/user"
+            ]
+          },
+          {
+            "group": "Client API",
+            "pages": [
+              "api/client/create-auth-client",
+              "api/client/methods",
+              "api/client/hooks"
+            ]
+          },
+          {
+            "group": "Utilities",
+            "pages": [
+              "api/utilities/crypto",
+              "api/utilities/cookies",
+              "api/utilities/oauth2"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Framework-agnostic authentication with TypeScript support",
+    "Extensive plugin ecosystem for advanced features (2FA, SSO, organizations)",
+    "Multiple authentication methods (email/password, OAuth, passkeys, magic links)",
+    "Built-in database adapters (Prisma, Drizzle, Kysely, MongoDB)",
+    "Client libraries for React, Vue, Svelte, and Solid",
+    "Framework integrations for Next.js, SvelteKit, Solid Start, TanStack Start",
+    "Comprehensive session management with multiple session support",
+    "OAuth2/OIDC provider capabilities",
+    "Rate limiting and security features",
+    "CLI for code generation and migrations"
+  ],
+  "publicApiSurface": [
+    "betterAuth(options)",
+    "createAuthClient(options)",
+    "twoFactor()",
+    "organization()",
+    "admin()",
+    "bearer()",
+    "jwt()",
+    "magicLink()",
+    "emailOTP()",
+    "passkey()",
+    "username()",
+    "phoneNumber()",
+    "anonymous()",
+    "oauthProxy()",
+    "oidcProvider()",
+    "deviceAuthorization()",
+    "multiSession()",
+    "customSession()",
+    "prismaAdapter()",
+    "drizzleAdapter()",
+    "kyselyAdapter()",
+    "mongoAdapter()",
+    "memoryAdapter()",
+    "useSession()",
+    "useSignIn()",
+    "useSignUp()",
+    "useSignOut()"
+  ]
+}
